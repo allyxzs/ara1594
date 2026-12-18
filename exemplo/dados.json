@@ -1,0 +1,52 @@
+{
+  "statements": [
+    {
+      "witness": "Ana Ribeiro",
+      "date": "2026-03-02",
+      "time": "09:10",
+      "event": "gate opened",
+      "note": "Saw the gate open",
+      "signed": true
+    },
+    {
+      "witness": "Bruno Costa",
+      "date": "2026-03-02",
+      "time": "09:55",
+      "event": "gate opened",
+      "note": "Heard the gate later",
+      "signed": true
+    },
+    {
+      "witness": "Ana Ribeiro",
+      "date": "2026-03-03",
+      "time": "14:00",
+      "event": "document delivered",
+      "note": "Envelope handed over",
+      "signed": true
+    },
+    {
+      "witness": "Carla Nunes",
+      "date": "2026-03-05",
+      "time": "11:30",
+      "event": "meeting",
+      "note": "Present at meeting",
+      "signed": false
+    },
+    {
+      "witness": "Bruno Costa",
+      "date": "2026-03-08",
+      "time": "16:20",
+      "event": "photo taken",
+      "note": "Photo of the yard",
+      "signed": true
+    },
+    {
+      "witness": "Carla Nunes",
+      "date": "2026-03-12",
+      "time": "10:00",
+      "event": "follow-up call",
+      "note": "Call summary",
+      "signed": true
+    }
+  ]
+}
